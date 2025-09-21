@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>movieflix - Movies</title>
+    <link rel="stylesheet" href="./styles/font-awesome.min.css">
+    <link rel="stylesheet" href="styles/aos.css">
+    <link rel="stylesheet" href="./styles/owl.carousel.min.css">
+    <link rel="stylesheet" href="./styles/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="./styles/movie.css">
+  <link rel="stylesheet" type="text/css" href="./styles/slick.css">
+  <link rel="stylesheet" type="text/css" href="./styles/slick-theme.css">
+</head>
+<body>
+     <div class="background">
+    <div class="container-fluid">
+       <nav class="navbar mynavbar navbar-expand-lg navbar-light bg-light">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        <span class="close-icon d-none">&times;</span>
+
+      </button>
+       <a class="navbar-brand mylogo" href="#"><img src="./images/logo-removebg-preview.png" alt="">movieflix</a>
+
+       <div class="collapse navbar-collapse mynavlink" id="navbarTogglerDemo03">
+         <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <li class="nav-item">
+                <a class="nav-link" href="./index.html">HOME <span class="sr-only">(current)</span></a>
+            </li>
+            <li class="nav-item activ">
+                <a class="nav-link" href="./movie.html"><span>MOVIES</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./series.html"><span>TV SERIES</span></a>
+            </li>
+           
+            <!-- <li class="nav-item">
+                <a class="nav-link" href="#">TOP RATED</a>
+            </li> -->
+        </ul>
+  </div>
+      <form class="form-inline my-2 my-lg-0">
+      <input class="form-control myinput mr-sm-2" type="search" placeholder="Search your movies here" aria-label="Search" id="search">
+      <button class="btn btn-outline-success my-2 my-sm-0" type="submit" id="search-button"><i class="fa fa-search" aria-hidden="true"></i></button>
+    </form>
+ </nav>
+</div>
+   <div class="heropage" data-aos="fade-up" data-aos-duration="800">
+    <a href="./index.html">
+        <h4 class="Home">Home /</h4>
+    </a>
+    <a href="">
+        <h4>Movies</h4>
+    </a>
+   </div>
+    <div class="preloader">
+  <img src="./images/logo-removebg-preview.png" alt="">
+   <h5>movieflix</h5>
+ </div>
+ <div class="trending" id="trending" data-aos="fade-up" data-aos-duration="800">
+  <h5>Trending Movies</h5>
+  <div class="owl-carousel1 owl-carousel">
+    <div class="item">
+      <img src="./images/28.webp" alt="">
+       <div class="cardbody">
+        <div class="number">
+            <span>1</span>
+        </div>
+       <div class="name">
+        <span>28</span><br>
+        <span>2025</span>
+       </div>
+    </div>
+    </div>
+    <div class="item">
+      <img src="./images/deadpool.webp" alt="">
+      <div class="cardbody">
+        <div class="number">
+            <span>2</span>
+        </div>
+       <div class="name">
+        <span>Deadpool</span><br>
+        <span>2025</span>
+       </div>
+    </div>
+    </div>
+    <div class="item">
+      <img src="./images/dragon.webp" alt="">
+      <div class="cardbody">
+        <div class="number">
+            <span>3</span>
+        </div>
+       <div class="name">
+        <span>how to Train Your Dragon</span><br>
+        <span>2025</span>
+       </div>
+    </div>
+    </div>
+    <div class="item">
+      <img src="./image3/legend.webp" alt="">
+        <div class="cardbody">
+            <div class="number">
+                <span>4</span>
+            </div>
+         <div class="name">
+            <span>The Karate Kid</span><br>
+            <span>2024</span>
+         </div>
+    </div>
+</div>
+    <div class="item">
+      <img src="./image3/angels.webp" alt="">
+       <div class="cardbody">
+        <div class="number">
+            <span>5</span>
+        </div>
+       <div class="name">
+        <span>City of Angels</span><br>
+        <span>2025</span>
+       </div>
+    </div>
+    </div>
+     <div class="item">
+      <img src="./image3/summer.webp" alt="">
+      <div class="cardbody">
+        <div class="number">
+            <span>6</span>
+        </div>
+       <div class="name">
+        <span>Summer Wars</span><br>
+        <span>2009</span>
+       </div>
+    </div>
+    </div>
+     <div class="item">
+      <img src="./image3/rinth.webp" alt="">
+        <div class="cardbody">
+            <div class="number">
+                <span>7</span>
+            </div>
+         <div class="name">
+            <span>Rinth</span><br>
+            <span>2021</span>
+         </div>
+    </div>
+</div>
+     <div class="item">
+      <img src="./image3/00ebb23c-0e0d-4810-896a-eb7044df1e65.webp" alt="">
+      <div class="cardbody">
+        <div class="number">
+            <span>8</span>
+        </div>
+       <div class="name">
+        <span>Dog man</span><br>
+        <span>2021</span>
+       </div>
+    </div>
+    </div>
+     <div class="item">
+      <img src="./image3/minecraft.webp" alt="">
+        <div class="cardbody">
+            <div class="number">
+                <span>9</span>
+            </div>
+         <div class="name">
+            <span>Minecraft</span><br>
+            <span>2025</span>
+         </div>
+    </div>
+  </div>
+ </div>
+  </div>
+  <div class="scrolbar" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" >
+  <i class="fa fa-arrow-up" aria-hidden="true"></i>
+</div>
+  <div class="popular" data-aos="fade-up" data-aos-duration="800">
+    <h5>Popular Movie Collection</h5>
+    <div class="owl-carousel1 owl-carousel">
+      
+     <a href="./jurassic.html">
+        <div class="item">
+      <img src="./image3/jurrasic.webp" alt="">
+      </div>
+      </a>
+      <div class="item">
+        <a href="./marvin.html">
+          <img src="./image3/marvel.webp" alt="">
+        </a> 
+     </div>
+     <div class="item">
+        <a href="./dc.html">
+          <img src="./image3/dc.webp" alt="">
+        </a> 
+     </div>
+     <div class="item">
+       <a href="./madmax.html">
+         <img src="./image3/madmax.webp" alt="">
+       </a>
+     </div>
+     <div class="item">
+       <a href="./star.html">
+         <img src="./image3/starwars.webp" alt="">
+       </a>
+      </div>
+      <a href="./planet.html">
+      <div class="item">
+      <img src="./image3/planet.webp" alt="">
+      </div>
+      </a>
+    </div>
+</div>
+  <div class="section4" data-aos="fade-up" data-aos-duration="800">
+  <h5>Genres</h5>
+  <div class="parents">
+   <a href="./action.html/action.html">
+    <img src="./images/action.webp" alt="">
+    </a>
+    <a href="./comedy.html">
+      <img src="./images/comedy.webp" alt="">
+    </a>
+    <a href="./drama.html">
+      <img src="./images/drama.webp" alt="">
+    </a>
+    <a href="./adventure.html">
+      <img src="./images/adventure.webp" alt="">
+    </a>
+    <a href="./romance.html">
+      <img src="./images/romance.webp" alt="">
+    </a>
+
+  </div>
+</div>
+<div class="toprated" id="toprated" data-aos="fade-up" data-aos-duration="800">
+        <h5 class="title">Top Rated Movies</h5>
+        <div class="owl-carousel1 owl-carousel">
+          <div class="item">
+            <a href="./download1.html">
+            <img src="./images/ironman.jpg" alt="">
+            </a>
+          </div>
+          <div class="item">
+            <a href="./download2.html">
+              <img src="./images/avengers.jpg" alt="">
+            </a>
+          </div>
+          
+          <div class="item">
+            <a href="./down5.html">
+              <img src="./images/wayhome.webp" alt="">
+            </a>
+          </div>
+          <div class="item">
+            <a href="movies.html?title=Deadpool">
+              <img src="./images/deadpool.webp" alt="">
+            </a>
+          </div>
+          <div class="item">
+            <a href="movies.html?title=Bad%20Guys">
+              <img src="./images/badguys.webp" alt="">
+            </a>
+          </div>
+          <div class="item">
+            <a href="movies.html?title=dragon">
+            <img src="./images/dragon.webp" alt="">
+            </a>
+        </div>
+          <div class="item">
+            <a href="movies.html?title=28">
+              <img src="./images/28.webp" alt="">
+            </a>
+      </div>
+      <div class="item">
+            <a href="movies.html?title=zoo">
+              <img src="./images/zoo.jpg" alt="">
+            </a>
+      </div>
+      <div class="item">
+            <a href="movies.html?title=jurasic">
+              <img src="./images/jurasic.webp" alt="">
+            </a>
+      </div>
+      <div class="item">
+        <a href="movies.html?title=war of the roses">
+          <img src="./image3/war of the roses.webp" alt="">
+        </a>
+      </div>
+    </div>
+  </div>
+   <div class="footer">
+  <div class="parent">
+    <div class="child">
+  <h5>Get in Touch</h5>
+  <span>download your favorite movies with movieflix and <br> stay connected with us</span>
+  <span>
+    <i class="fa fa-facebook" aria-hidden="true"></i>
+    <i class="fa fa-twitter" aria-hidden="true"></i>
+   <i class="fa fa-linkedin" aria-hidden="true"></i>
+   <i class="fa fa-instagram" aria-hidden="true"></i>
+</span>
+  <span>Email: support@movieflix.com</span>
+  <span>Phone: +1 234 567 890</span>
+</div> 
+  <div class="child">
+  <h5>Services</h5>
+    <a href="./movie.html">
+  <span>movies</span>
+  </a>
+  <a href="./series.html">
+  <span>TV Shows</span>
+  </a>
+  <a href="#trending">
+  <span>Trending movies</span>
+  </a>
+  <a href="#toprated">
+  <span>Top Rated</span>
+  </a>
+  </div>
+  <div class="child">
+    <h5>About</h5>
+    <span>Company</span>
+    <span>Careers</span>
+    <span>Blog</span>
+    <span>Press</span>
+    <span>Investors</span>
+  </div>
+  <div class="child">
+    <h5>Support</h5>
+    <span>Help Center</span>
+    <span>Safety Center</span>
+    <span>Community Guidelines</span>
+    <span>Feedback</span>
+    <span>Contact Us</span>
+</div>
+</div>
+<p>© movieflix2025 all rights reserved. |  Terms of use  </p>
+</div>
+</div>
+    
+</body>
+<script src="./script/aos.js"></script>
+<script>
+      AOS.init();
+    </script>
+
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+   <script src="./script/jquery.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script> 
+  <script src="./script/owl.carousel.min.js"></script>
+  <!-- <script  src="./script/slick.min.js"></script> -->
+  <script  src="./script/index.js"></script>
+  
+  
+</html>

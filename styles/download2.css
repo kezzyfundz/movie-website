@@ -1,0 +1,576 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.background{
+    background:  linear-gradient(to bottom, #180377 , #18027a ,  #da0332 ) !important;
+    /* height: 500px; */
+}
+ .mynavbar{
+    background-color: transparent !important;
+    color: white !important;
+    width:100% !important; ;
+    /* margin: 0 auto;    */
+     transition: all 0.5s ease-in-out ;
+     opacity: 1; 
+    transform: translateY(-10px); 
+}
+.background .mynavbar .mylogo{
+    font-weight: 850;
+    font-size: 28px;
+    font-family: poppins, sans-serif; 
+    color: white;
+}
+.background .mynavbar .mylogo img{
+    width: 40px;
+    height: 40px;
+}
+.background .mynavbar .mynavlink{
+    padding-left: 200px;
+}
+.background .mynavbar .mynavlink a{
+    color: white !important;
+    /* font-size: 15px !important; */
+    font-size: 80% !important;
+     font-weight: 600 !important;
+    padding: 0px 30px !important;
+    font-family: poppins, sans-serif !important;
+}
+.background .container-fluid{
+    width: 90% !important;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:50px  ; */
+}
+
+
+.background h4{
+    color: white;
+    font-size: 250%;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 50px 0px;
+    text-decoration: none;
+}
+.fixed{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1200;
+    background-color: black !important; ;
+    /* opacity: 1; */
+     transform: translateY(0);   
+}
+#search-button{
+     background: rgb(6, 6, 109);
+    border-radius: 50%;
+    color: white;
+    border: none !important;
+    outline: none !important;
+
+}
+.navbar-toggler .close-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  color: white;
+  font-weight: 600;
+}
+.navbar-toggler-icon{
+    background-color: rgb(6, 6, 109) !important ;
+}
+.activ span{
+    color: rgba(255, 255, 255, 0.349) !important;
+    /* border-bottom: 2px solid  rgb(6, 6, 109); */
+    font-weight: 600;
+    font-size: 120%;
+}
+.navbar-toggler-icon{
+    background-color: rgba(255, 255, 255, 0.356) !important ;
+}
+.navbar-toggler:focus{
+    /* background-color: rgb(6, 6, 109) !important ; */
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+.heropage.item2{
+    background-image: url("../images/avengers.jpg");
+    background-size: cover;
+    /* background-position: center; */
+     /* height: 80vh;  */
+    width: 100%;
+    max-width: 100%;
+    /* height: 100vh; */
+    position: relative;
+    /* filter: grayscale(100%); */
+    background-repeat: no-repeat;
+    
+}
+.heropage.item3{
+    background-image: url("../image3/avengers4.png");
+    background-size: cover;
+    /* background-position: center; */
+     /* height: 80vh;  */
+    width: 100%;
+    max-width: 100%;
+    /* height: 100vh; */
+    position: relative;
+    /* filter: grayscale(100%); */
+    background-repeat: no-repeat;
+    
+}
+.heropage{
+    background-image: url("../image3/avengers3.jpg");
+    background-size: cover;
+    background-position: center;
+     /* height: 80vh;  */
+    width: 100%;
+    max-width: 100%;
+    /* height: 100vh; */
+    position: relative;
+    /* filter: grayscale(100%); */
+    background-repeat: no-repeat;
+   
+}
+.heropage .overlay{
+   background-color: rgba(0, 0, 0, 0.445);
+    background-size: cover;
+    background-position: center;
+     /* height: 75vh;  */
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+}
+
+.heropage .content{
+    /* text-align: center; */
+    font-size: 50px;
+    font-weight: 400;
+    padding: 15pc 0px;
+    color: white;
+    font-family: poppins, sans-serif;
+    /* display: block; */
+    align-items: center;
+    /* justify-content: center; */
+    text-align: center;
+}
+.heropage .content h5{
+    font-size: 30px;
+    font-weight: 600;
+    /* margin-bottom: 20px; */
+    font-family: poppins, sans-serif;
+
+}
+.herologo {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.herologo img {
+  width: 30%;
+  height: 50px;
+  object-fit: contain;
+  vertical-align: middle;
+  /* margin-left: 30px; */
+  /* text-align: center; */
+    /* display: inline-flex; */
+    /* margin:0px auto; */
+}
+
+.herologo .logotext {
+  font-weight: 700;
+  font-size: 1.3em;
+  color: #fff;
+  letter-spacing: 1px;
+}
+.heropage .content img{
+    width: 30%;
+}
+.heropage .content button{
+    background-color: rgb(6, 6, 109);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    /* cursor: pointer; */
+    transition: all 0.3s ease-in-out;
+}
+.heropage .content button:hover{
+    background-color:rgba(6, 6, 109, 0.829);
+    /* color: rgb(6, 6, 109); */
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.heropage .content p{
+    font-size: 20px;
+    font-weight: 500;
+    /* margin-bottom: 20px; */
+    font-family: poppins, sans-serif;
+    color: white;
+    margin: 0px !important;
+    text-align: center;
+}
+html{
+    scroll-behavior: smooth;
+}
+.scrolbar{
+    height: 50px;
+    width: 50px;
+   position:  fixed;
+    right: 18px;
+    line-height: 50px;
+    z-index: 9999999;
+    bottom: 25px;
+    /* display: none; */
+    background: rgb(6, 6, 109);
+    border-radius: 50%;
+    text-align: center;
+    color: white;
+    font-size: large;
+    transition: opacity 0.5s ease-in-out;
+    /* text-decoration: none; */
+    /* -webkit-box-shadow: 0 0 15px 0 rgba(54, 54, 54, 0.3); */
+}
+.hide {
+    opacity: 0;
+    pointer-events: none;
+}
+.preloader{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(6, 6, 109) !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+.preloader img{
+    width: 20%;
+    height: auto;
+    animation: blink 4s linear infinite;
+}
+.preloader h5{
+    font-weight: 900;
+    font-size: 50px;
+    font-family: poppins, sans-serif; 
+    color: white;
+    animation: blink 4s linear infinite;
+    padding-right: 20px;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.container {
+    text-align: center;
+    scroll-margin-top: 250px;
+}
+.container h3{
+    color: white ;
+    font-weight: 700;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px 0px
+}
+.container p{
+    color: rgba(255, 255, 255, 0.555) ;
+    font-weight: 700;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px 0px
+}
+.container button{
+    background-color: rgb(6, 6, 109);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    /* cursor: pointer; */
+    transition: all 0.3s ease-in-out;
+    margin: 0px 10px;
+}
+.container select{
+   background-color: rgb(6, 6, 109);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    /* cursor: pointer; */
+    transition: all 0.3s ease-in-out;
+    /* margin: 20px 0px 0px 0px;  */
+}
+.container button:hover{
+    background-color:rgba(6, 6, 109, 0.829);
+    /* color: rgb(6, 6, 109); */
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.footer{
+    /* background-color:  #da0332a2; */
+     background:  linear-gradient(to bottom, #1c048a , #1b067c ,  #da0332 );
+
+    width: 100%;
+}
+.footer .parent{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    margin: 0px auto;
+    width: 90%;
+}
+.footer .child{
+    color: white;
+    margin: 20px 0px;
+}
+.footer h5{
+    color: white;
+    font-weight: 700;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px 0px;
+}
+.footer span{
+    color: white;
+    font-family: poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    display: block;
+    margin: 5px auto;
+}
+.footer span i{
+    /* color:  rgb(6, 6, 109); */
+    /* font-family: poppins, sans-serif; */
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0px 10px;
+}
+.footer p{
+    color: white;
+    font-family: poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    margin: 5px auto;
+    width: 40%;
+    text-align: center;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+@media screen and (max-width:1183px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+}
+.background .mynavbar .mynavlink{
+    padding-left: 70px;
+    font-size: 20px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 15px !important;
+    /* margin: 8px 0px !important; */
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    max-width: 100%;
+    height: auto ;
+    vertical-align: middle;
+    display: inline-block;
+}
+.background .container-fluid{
+    width: 95% !important;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:50px  ; */
+}
+}
+@media screen and (max-width:1024px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+}
+.background .mynavbar .mynavlink{
+    padding-left: 70px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 15px !important;
+    /* margin: 8px 0px !important; */
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    max-width: 100%;
+    height: auto ;
+    vertical-align: middle;
+    display: inline-block;
+}
+.background .container-fluid{
+    width: 95% !important;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:50px  ; */
+}
+}
+@media screen and (max-width:990px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+
+}
+.background .mynavbar .mynavlink{
+    padding-left: 0px;
+    font-size: 25px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 10px !important;
+    margin: 8px 0px !important;
+    
+}
+.footer .parent{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* justify-content: space-between; */
+    gap: 50px;
+    padding: 20px 30px;
+    margin: 0px auto;
+    width: 90%;
+}
+.footer span{
+    color: rgba(255, 255, 255, 0.37);
+    /* margin: 10px 0px; */
+}
+.footer .child h5{
+    font-size: 30px;
+    font-family: 600;
+}
+}
+
+
+@media screen and (max-width:768px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+
+}
+.background .mynavbar .mynavlink{
+    padding-left: 0px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 10px !important;
+    margin: 8px 0px !important;
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    max-width: 100%;
+    height: auto ;
+    vertical-align: middle;
+    display: inline-block;
+}
+.footer .parent{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* justify-content: space-between; */
+    gap: 50px;
+    padding: 20px 30px;
+    margin: 0px auto;
+    width: 90%;
+}
+}
+
+
+@media screen and (max-width:487px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+
+}
+.background .mynavbar .mynavlink{
+    padding-left: 0px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 10px !important;
+    margin: 8px 0px !important;
+}
+.footer .parent{
+    display: block;
+    justify-content: space-between;
+    padding: 20px 30px;
+    margin: 0px;
+    width: 100%;
+}
+.footer p{
+    width: 100%;
+    text-align: center;
+    margin: 0px;
+
+}
+.footer span{
+    color: rgba(255, 255, 255, 0.37);
+    /* margin: 10px 0px; */
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    max-width: 100%;
+    
+}
+.heropage .content{
+    padding: 7pc 0px;
+    width: 90%;
+     /* text-align: normal; */
+    margin: 0px auto ;
+}
+.heropage .content img{
+    width: 15%;
+}
+.background .container-fluid{
+    width: 100% !important;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:50px  ; */
+}
+.container option {
+    font-size: 10px;
+    width: 10%;
+}
+.container p {
+    text-align: center;
+    scroll-margin-top: 350px;
+}
+}

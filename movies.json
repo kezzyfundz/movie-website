@@ -1,0 +1,130 @@
+[
+    {
+        "title": "Inception",
+        "year": 2010,
+        "genre": ["Action", "Sci-Fi", "Thriller"],
+        "director": "Christopher Nolan",
+        "rating": 8.8,
+        "poster": "https://example.com/inception-poster.jpg",
+        "download": "https://example.com/inception-download"
+    },
+    {
+        "title": "The Shawshank Redemption",
+        "year": 1994,
+        "genre": ["Drama"],
+        "poster": "https://example.com/shawshank-poster.jpg",
+        "director": "Frank Darabont",
+        "rating": 9.3,
+        "download": "https://example.com/shawshank-redemption-download"
+    },
+    
+  
+    {
+        "title": "The Avengers",
+        "year": 2012,
+        "genre": ["Action", "Adventure", "Sci-Fi"],
+        "poster": "./images/avengers.jpg",
+        "director": "Joss Whedon",
+        "rating": 8.0,
+        "download": "https://example.com/avengers-download"
+    },
+    {
+        "title": "The Dark Knight",
+        "year": 2008,
+        "genre": ["Action", "Crime", "Drama"],
+        "poster": "https://example.com/dark-knight-poster.jpg",
+        "director": "Christopher Nolan",
+        "rating": 9.0,
+      "download": "https://example.com/dark-knight-download"
+  },
+{
+  "title": "zoo",
+  "year": "",
+  "genre": [],
+  "director": "",
+  "rating": 0,
+  "poster": "./images/zoo.jpg",
+  "download": "./down5.html"
+},
+  {
+    "title": "28",
+    "year": "2024",
+    "genre": ["Action", "Crime", "Drama"],
+    "director": "",
+    "rating": 11.9,
+    "poster": "./images/28.webp",
+    "download": "#"
+  },
+  {
+    "title": "deadpool",
+    "year": "2021",
+    "genre": ["Action", "Crime", "Drama"],
+    "director": "Christopher Nolan",
+    "rating": 10.0,
+    "poster": "./images/deadpool.webp",
+    "download": "#"
+  },
+  {
+    "title": "Bad Guys",
+    "year": "",
+    "genre": [],
+    "director": "",
+    "rating": 0,
+    "poster": "./images/badguys.webp",
+    "download": "#"
+  },
+  {
+    "title": "jurasic",
+    "year": "",
+    "genre": [],
+    "director": "",
+    "rating": 0,
+    "poster": "./images/jurasic.webp",
+    "download": "#"
+  },
+  {
+    "title": "Sing",
+    "year": "",
+    "genre": [],
+    "director": "",
+    "rating": 0,
+    "poster": "./images/sing.webp",
+    "download": "#"
+  },
+  {
+    "title": "Cartoon",
+    "year": "",
+    "genre": [],
+    "director": "",
+    "rating": 0,
+    "poster": "./images/cartoon.jpg",
+    "download": "#"
+  },
+   {
+    "title": "war of the roses",
+    "year": "",
+    "genre": [],
+    "director": "",
+    "rating": 0,
+    "poster": "./image3/war of the roses.webp",
+    "download": "#"
+  },
+  {
+    "title": "dragon",
+    "year": "",
+    "genre": [],
+    "director": "",
+    "rating": 0,
+    "poster": "./images/dragon.webp",
+    "download": "#"
+  },
+  {
+    "title": "Stitch",
+    "year": "",
+    "genre": [],
+    "director": "",
+    "rating": 0,
+    "poster": "./images/stitch.webp",
+    "download": "#"
+  }
+]

@@ -1,0 +1,29 @@
+// Get the movie title from the URL
+function getQueryParam(param) {
+  const urlParams = new URLSearchParams(window.location.search);
+  return urlParams.get(param);
+}
+
+const movieTitle = getQueryParam('title');
+
+fetch('movies.json')
+  .then(response => response.json())
+  .then(movies => {
+    const movie = movies.find(m => m.title === movieTitle);
+    const container = document.getElementById('movie-details');
+    if (!movie) {
+      container.innerHTML = '<p>Movie not found.</p>';
+      return;
+    }
+    container.innerHTML = `
+      <h1>${movie.title}</h1>
+      <img src="${movie.poster}" alt="${movie.title} Poster" style="max-width:300px;">
+      <p><strong>Year:</strong> ${movie.year}</p>
+      <p><strong>Genre:</strong> ${movie.genre.join(', ')}</p>
+      <p><strong>Director:</strong> ${movie.director}</p>
+      <p><strong>Rating:</strong> ${movie.rating}</p>
+      <a href="${movie.download}" class="btn btn-primary">Download</a>
+      <br><br>
+      <a href="index.html">Back to all movies</a>
+    `;
+  });

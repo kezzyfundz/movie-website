@@ -1,0 +1,414 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.background{
+    background:  linear-gradient(to bottom, #180377 , #18027a ,  #da0332 ) !important;
+    /* height: 500px; */
+}
+ .mynavbar{
+    background-color: transparent !important;
+    color: white !important;
+    width:100% !important; ;
+    /* margin: 0 auto;    */
+     transition: all 0.5s ease-in-out ;
+     opacity: 1; 
+    transform: translateY(-10px); 
+}
+.background .mynavbar .mylogo{
+    font-weight: 850;
+    font-size: 28px;
+    font-family: poppins, sans-serif; 
+    color: white;
+}
+.background .mynavbar .mylogo img{
+    width: 40px;
+    height: 40px;
+}
+.background .mynavbar .mynavlink{
+    padding-left: 200px;
+}
+.background .mynavbar .mynavlink a{
+    color: white !important;
+    /* font-size: 15px !important; */
+    font-size: 80% !important;
+     font-weight: 600 !important;
+    padding: 0px 30px !important;
+    font-family: poppins, sans-serif !important;
+}
+.background .container-fluid{
+    width: 90% !important;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:50px  ; */
+}
+
+
+.background h4{
+    color: white;
+    font-size: 250%;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 50px 0px;
+    text-decoration: none;
+}
+.fixed{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1200;
+    background-color: black !important; ;
+    /* opacity: 1; */
+     transform: translateY(0);   
+}
+#search-button{
+     background: rgb(6, 6, 109);
+    border-radius: 50%;
+    color: white;
+    border: none !important;
+    outline: none !important;
+
+}
+.navbar-toggler .close-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+  color: white;
+  font-weight: 600;
+}
+.navbar-toggler-icon{
+    background-color: rgb(6, 6, 109) !important ;
+}
+.activ span{
+    color: rgba(255, 255, 255, 0.349) !important;
+    /* border-bottom: 2px solid  rgb(6, 6, 109); */
+    font-weight: 600;
+    font-size: 120%;
+}
+.navbar-toggler-icon{
+    background-color: rgba(255, 255, 255, 0.356) !important ;
+}
+.navbar-toggler:focus{
+    /* background-color: rgb(6, 6, 109) !important ; */
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    width: 100%;
+    height: 75vh ;
+    vertical-align: middle;
+    display: inline-block;
+}
+.heropage{
+    width: 100%;
+}
+.newrelease{
+    margin: 40px auto 0px;
+    width: 95%;
+}
+
+.newrelease h6{
+    color: white;
+    font-size: 190%;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* text-align: center; */
+    width: 85%;
+}
+.available{
+    margin: 10px auto 0px;
+    width: 95%;
+}
+
+
+
+.available h6{
+    color: white;
+    font-size: 190%;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.available .parent{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    width: 95%;
+    margin: 20px auto;
+}
+.available .parent .cards{
+    width: 100%;
+}
+.footer{
+    /* background-color:  #da0332a2; */
+     background:  linear-gradient(to bottom, #1a0674 , #160369 ,  #da0332 );
+
+    width: 100%;
+}
+.footer .parent{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 30px;
+    margin: 0px auto;
+    width: 90%;
+}
+.footer .child{
+    color: white;
+    margin: 20px 0px;
+}
+.footer span{
+    color: white;
+    font-family: poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    display: block;
+    margin: 5px auto;
+}
+.footer span i{
+    /* color:  rgb(6, 6, 109); */
+    /* font-family: poppins, sans-serif; */
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0px 10px;
+}
+.footer p{
+    color: white;
+    font-family: poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    margin: 5px auto;
+    width: 40%;
+    text-align: center;
+}
+.footer h4{
+    color: white;
+    font-weight: 700;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px 0px;
+}
+@media screen and (max-width:1183px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+}
+.background .mynavbar .mynavlink{
+    padding-left: 70px;
+    font-size: 20px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 15px !important;
+    /* margin: 8px 0px !important; */
+}
+.background .container-fluid{
+    width: 95% !important;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:50px  ; */
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    max-width: 100%;
+    height: auto ;
+    vertical-align: middle;
+    display: inline-block;
+}
+}
+@media screen and (max-width:1024px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+}
+.background .mynavbar .mynavlink{
+    padding-left: 70px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 15px !important;
+    /* margin: 8px 0px !important; */
+}
+.background .container-fluid{
+    width: 95% !important;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:50px  ; */
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    max-width: 100%;
+    height: auto ;
+    vertical-align: middle;
+    display: inline-block;
+}
+@media screen and (max-width:990px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+
+}
+.background .mynavbar .mynavlink{
+    padding-left: 0px;
+    font-size: 25px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 10px !important;
+    margin: 8px 0px !important;
+    
+}
+.footer .parent{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* justify-content: space-between; */
+    gap: 50px;
+    padding: 20px 30px;
+    margin: 0px auto;
+    width: 90%;
+}
+.footer span{
+    color: rgba(255, 255, 255, 0.37);
+    /* margin: 10px 0px; */
+}
+.footer .child h5{
+    font-size: 30px;
+    font-family: 600;
+}
+}
+
+
+}
+@media screen and (max-width:768px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+
+}
+.background .mynavbar .mynavlink{
+    padding-left: 0px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 10px !important;
+    margin: 8px 0px !important;
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    max-width: 100%;
+    height: auto ;
+    vertical-align: middle;
+    display: inline-block;
+}
+.footer .parent{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* justify-content: space-between; */
+    gap: 50px;
+    padding: 20px 30px;
+    margin: 0px auto;
+    width: 90%;
+}
+}
+
+
+@media screen and (max-width:487px){
+    .myinput{
+        width: 80%;
+        margin: 0px 6px;
+
+}
+.background .mynavbar .mynavlink{
+    padding-left: 0px;
+}
+.background .mynavbar .mynavlink a{
+    padding: 0px 10px !important;
+    margin: 10px 0px;
+}
+.footer .parent{
+    display: block;
+    justify-content: space-between;
+    padding: 20px 30px;
+    margin: 0px;
+    width: 100%;
+}
+.footer p{
+    width: 100%;
+    text-align: center;
+    margin: 0px;
+
+}
+.footer span{
+    color: rgba(255, 255, 255, 0.37);
+    /* margin: 10px 0px; */
+}
+.heropage img{
+    /* background-image:  url("../images/big\ action.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover; */
+    max-width: 100%;
+    height: auto ;
+    vertical-align: middle;
+    display: inline-block;
+}
+.background .container-fluid{
+    width: 100% !important;
+    /* height: 100vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin:50px  ; */
+}
+.newrelease h6{
+    color: white;
+    font-size: 150%;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* text-align: center; */
+    width: 85%;
+}
+
+
+.available h6{
+    color: white;
+    font-size: 150%;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* text-align: center; */
+    width: 95%;
+    margin: 10px auto ;
+}
+.available .parent{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;
+    width: 95%;
+    margin: 20px auto;
+
+}
+
+.available .parent .cards{
+    width: 50%;
+    margin: 0px auto;
+    height: auto;
+}
+
+}
+/* ...existing code... */
+
